@@ -1,0 +1,10 @@
+git init
+
+git add *
+
+git commit -m "first commit"
+
+git remote add origin ^[[200~https://github.com/huhuangcheng/my-vue-fontend.git~(地址)
+
+git push -u origin master
+
